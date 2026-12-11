@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "plugin": "zpm-zsh/pr-vi-mode",
+  "name": "Vi mode",
+  "description": "Vi keymap indicator, shown only in normal (command) mode.",
+  "target": "segment",
+  "variable": "pr_vi_mode",
+  "async": true,
+  "requires": {
+    "plugins": [
+      "zpm-zsh/colors"
+    ],
+    "commands": []
+  },
+  "settings": {
+    "PR_VI_MODE_NORMAL_SYMBOL": {
+      "type": "string",
+      "default": "NORMAL",
+      "description": "Text shown in the vi normal (vicmd) keymap."
+    }
+  },
+  "variants": [
+    {
+      "id": "normal",
+      "description": "Vi normal mode: symbol in yellow.",
+      "when": {
+        "keymap": "normal"
+      },
+      "sample": [
+        {
+          "text": "{PR_VI_MODE_NORMAL_SYMBOL}",
+          "style": [
+            "yellow",
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hidden",
+      "description": "Insert mode: nothing is shown.",
+      "sample": []
+    }
+  ]
+}
