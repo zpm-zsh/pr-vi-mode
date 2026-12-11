@@ -4,6 +4,7 @@
   "name": "Vi mode",
   "description": "Vi keymap indicator, shown only in normal (command) mode.",
   "target": "segment",
+  "side": "left",
   "variable": "pr_vi_mode",
   "async": true,
   "requires": {
